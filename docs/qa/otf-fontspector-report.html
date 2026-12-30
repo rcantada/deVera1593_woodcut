@@ -1,0 +1,340 @@
+<html lang="en" data-lt-installed="true" data-bs-theme="dark"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontspector</title>
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css" type="text/css">
+    <link rel="stylesheet" href="/fontspector/fontspector.css" type="text/css">
+    <script src="/fontspector/cmark-gfm.js"></script>
+    <script type="module" crossorigin="" src="/fontspector/assets/index-B3ZAFX6O.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/fontspector/assets/index-Cn8Nt51k.css">
+  </head>
+  <body>
+    <div id="app" data-v-app=""><div class="orchestrator-container"></div><div id="app-container"><!----><div id="results-container"><nav class="navbar bg-navbar px-5 mb-4"><a class="leftarrow text-secondary text-decoration-none" href="#">←</a><a class="navbar-brand d-block"><img src="/fontspector/lens.svg" width="60" height="60" class="d-inline-block align-top m-2" alt=""><div class="d-inline-block align-middle"> Fontspector Problem Report <br> for <span id="font-name">deVera1593</span></div><div class="fs-6 pl-4 text-muted"> v1.6.0 – <a href="https://github.com/fonttools/fontspector/issues">Report tool issues</a></div></a><div id="badges"><span class="mx-2" title="Fatal">💀 <span>0</span></span><span class="mx-2" title="Error">💥 <span>0</span></span><span class="mx-2" title="Fail">🔥 <span>0</span></span><span class="mx-2" title="Warn">⚠️ <span>7</span></span><span class="mx-2" title="Info">ℹ️ <span>1</span></span><span class="mx-2" title="Pass">✅ <span>0</span></span><span class="mx-2" title="Skip">⏩ <span>0</span></span></div><button class="btn btn-primary">Download Report</button><div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="view-switch"><label class="form-check-label" for="view-switch">Classic view</label></div><div class="btn">☀️</div></nav><!----><div class="container" id="problem-container"><!----><hr><div><p><span class="resultclass">Requires manual fix</span> (145 issues across 2 files) <!----></p><details open=""><summary class="mb-2">Font <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-info m-1">INFO</span><span class="checkname">Font contains all required tables?</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>According to the OpenType spec <a href="https://docs.microsoft.com/en-us/typography/opentype/spec/otff#required-tables">https://docs.microsoft.com/en-us/typography/opentype/spec/otff#required-tables</a></p>
+<p>Whether TrueType or CFF outlines are used in an OpenType font, the following tables are required for the font to function correctly:</p>
+<ul>
+<li>cmap (Character to glyph mapping)⏎ - head (Font header)⏎ - hhea (Horizontal header)⏎ - hmtx (Horizontal metrics)⏎ - maxp (Maximum profile)⏎ - name (Naming table)⏎ - OS/2 (OS/2 and Windows specific metrics)⏎ - post (PostScript information)</li>
+</ul>
+<p>The spec also documents that TrueType outlines require the following table:</p>
+<ul>
+<li>loca (Index to Location)</li>
+</ul>
+<p>The spec also documents that variable fonts require the following table:</p>
+<ul>
+<li>STAT (Style attributes)</li>
+</ul>
+<p>Depending on the typeface and coverage of a font, certain tables are recommended for optimum quality.</p>
+<p>For example:⏎ - the performance of a non-linear font is improved if the VDMX, LTSH,   and hdmx tables are present.⏎ - Non-monospaced Latin fonts should have a kern table.⏎ - A gasp table is necessary if a designer wants to influence the sizes   at which grayscaling is used under Windows. Etc.</p>
+</p><div class="message-block"><span class="badge text-bg-info m-1">INFO</span><span class="message-code">optional-tables</span><p class="message"><p>This font contains the following optional tables:</p>
+<p>GPOS
+GSUB</p>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Glyph I <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Check if each glyph has the recommended amount of contours.</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>Visually QAing thousands of glyphs by hand is tiring. Most glyphs can only be constructured in a handful of ways. This means a glyph's contour count will only differ slightly amongst different fonts, e.g a 'g' could either be 2 or 3 contours, depending on whether its double story or single story.</p>
+<p>However, a quotedbl should have 2 contours, unless the font belongs to a display family.</p>
+<p>This check currently does not cover variable fonts because there's plenty of alternative ways of constructing glyphs with multiple outlines for each feature in a VarFont. The expected contour count data for this check is currently optimized for the typical construction of glyphs in static fonts.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">contour-count</span><p class="message"><p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are
+inferred from the typical amounts of contours observed in a
+large collection of reference font families. The divergences
+listed below may simply indicate a significantly different
+design on some of your glyphs. On the other hand, some of these
+may flag actual bugs in the font such as glyphs mapped to an
+incorrect codepoint. Please consider reviewing the design and
+codepoint assignment of these to make sure they are correct.</p>
+<p>The following glyphs do not have the recommended number of contours:</p>
+<ul>
+<li>I (U+0049): found 4, expected one of: [1, 2, 3]</li>
+<li>J (U+004A): found 4, expected one of: [1, 2, 3]</li>
+<li>S (U+0053): found 3, expected one of: [1, 2, 5]</li>
+</ul>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Glyph kudlit_i <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Check GDEF mark glyph class doesn't have characters that are not marks.</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>Glyphs in the GDEF mark glyph class become non-spacing and may be repositioned if they have mark anchors.</p>
+<p>Only combining mark glyphs should be in that class. Any non-mark glyph must not be in that class, in particular spacing glyphs.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">non-mark-chars</span><p class="message"><p>The following non-mark characters should not be in the GDEF mark glyph class:</p>
+<ul>
+<li>U+E030 (kudlit_i)</li>
+<li>U+E031 (kudlit_u)</li>
+<li>U+E032 (tuldok_e)</li>
+<li>U+E033 (tuldok_o)</li>
+<li>U+E034 (krus_virama)</li>
+</ul>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Opentype Specification Checks <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Ensure Fonts have 'ital' STAT axis.</span><!----><span class="affected-files"> (Affects A collection)</span><!----></summary><!----><p class="rationale"><p>Check that related Upright and Italic have an 'ital' axis in the STAT table.</p>
+<p>Since the STAT table can be used to create new instances, it is important to ensure that such an 'ital' axis be the last one declared in the STAT table so that the eventual naming of new instances follows the subfamily traditional scheme (RIBBI / WWS) where "Italic" is always last.</p>
+<p>The 'ital' axis should also be strictly boolean, only accepting values of 0 (for Uprights) or 1 (for Italics). This usually works as a mechanism for selecting between two linked variable font files.</p>
+<p>Also, the axis value name for uprights must be set as elidable.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">no-stat-table</span><p class="message"><p>Static font is missing the 'STAT' table.</p>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Table cmap <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Check that format 12 cmap subtables are correctly constituted.</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>If a format 12 cmap table is used to address codepoints beyond the BMP, it should actually contain such codepoints. Additionally, it should also contain all characters mapped in the format 4 subtable.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">missing-format-4</span><p class="message"><p>The format 12 subtable did not contain all codepoints from the format 4 subtable:</p>
+<ul>
+<li>U+FFFF</li>
+</ul>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Table name <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Are there duplicate characters in the NAME table?</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>Duplicate spaces (or other non-visible characters) can be overlooked easily, which is why it's important to catch them.</p>
+<p>By default: FAIL: [<space>] WARN: [-] PASS: [a-z, A-Z, 0-9]</space></p>
+<p>config: name_ids_to_be_checked or name_ids_to_be_skipped</p>
+</p><div class="message-block"><span class="badge text-bg-info m-1">INFO</span><span class="message-code">repeated-characters-info</span><p class="message"><p>Name table record 3/1/1033/LICENSE_DESCRIPTION has repeated characters <code>/</code>:
+`This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+<a href="http://scripts.sil.org/OFL">http://scripts.sil.org/OFL</a></p>
+<hr>
+<h2>SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007</h2>
+<p>PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.</p>
+<p>The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.</p>
+<p>DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.</p>
+<p>"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).</p>
+<p>"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).</p>
+<p>"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.</p>
+<p>"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.</p>
+<p>PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:</p>
+<ol>
+<li>
+<p>Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.</p>
+</li>
+<li>
+<p>Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.</p>
+</li>
+<li>
+<p>No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.</p>
+</li>
+<li>
+<p>The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.</p>
+</li>
+<li>
+<p>The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.</p>
+</li>
+</ol>
+<p>TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.</p>
+<p>DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.`</p>
+</p></div><div class="message-block"><span class="badge text-bg-info m-1">INFO</span><span class="message-code">repeated-characters-info</span><p class="message"><p>Name table record 3/1/1033/LICENSE_DESCRIPTION has repeated characters <code></code>:
+`This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+<a href="http://scripts.sil.org/OFL">http://scripts.sil.org/OFL</a></p>
+<hr>
+<h2>SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007</h2>
+<p>PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.</p>
+<p>The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.</p>
+<p>DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.</p>
+<p>"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).</p>
+<p>"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).</p>
+<p>"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.</p>
+<p>"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.</p>
+<p>PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:</p>
+<ol>
+<li>
+<p>Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.</p>
+</li>
+<li>
+<p>Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.</p>
+</li>
+<li>
+<p>No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.</p>
+</li>
+<li>
+<p>The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.</p>
+</li>
+<li>
+<p>The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.</p>
+</li>
+</ol>
+<p>TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.</p>
+<p>DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.`</p>
+</p></div><div class="message-block"><span class="badge text-bg-info m-1">INFO</span><span class="message-code">repeated-characters-info</span><p class="message"><p>Name table record 3/1/1033/LICENSE_URL has repeated characters <code>/</code>:
+<code>http://scripts.sil.org/OFL</code></p>
+</p></div><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">repeated-characters-warn</span><p class="message"><p>Name table record 3/1/1033/LICENSE_DESCRIPTION has repeated characters <code>-</code>:
+`This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+<a href="http://scripts.sil.org/OFL">http://scripts.sil.org/OFL</a></p>
+<hr>
+<h2>SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007</h2>
+<p>PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.</p>
+<p>The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.</p>
+<p>DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.</p>
+<p>"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).</p>
+<p>"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).</p>
+<p>"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.</p>
+<p>"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.</p>
+<p>PERMISSION &amp; CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:</p>
+<ol>
+<li>
+<p>Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.</p>
+</li>
+<li>
+<p>Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.</p>
+</li>
+<li>
+<p>No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.</p>
+</li>
+<li>
+<p>The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.</p>
+</li>
+<li>
+<p>The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.</p>
+</li>
+</ol>
+<p>TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.</p>
+<p>DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.`</p>
+</p></div><!----></details></details><details open=""><summary class="mb-2">Universal Profile Checks <!----></summary><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Check math signs have the same width.</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>#,         It is a common practice to have math signs sharing the same width         (preferably the same width as tabular figures accross the entire font family).</p>
+<p>This probably comes from the will to avoid additional tabular math signs knowing that their design can easily share the same width.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">width-outliers</span><p class="message"><p>The most common width is 868 among a set of 5  math glyphs.
+The following math glyphs have a different width, though:
+width=709: greater, less</p>
+</p></div><!----></details><details class="mb-3"><summary><span class="badge status-badge text-bg-warning m-1">WARN</span><span class="checkname">Ensure indic fonts have the Indian Rupee Sign glyph.</span><!----><span class="affected-files"> (Affects deVera1593-Woodcut.otf)</span><!----></summary><!----><p class="rationale"><p>Per Bureau of Indian Standards every font supporting one of the official Indian languages needs to include Unicode Character “₹” (U+20B9) Indian Rupee Sign.</p>
+</p><div class="message-block"><span class="badge text-bg-warning m-1">WARN</span><span class="message-code">missing-rupee</span><p class="message"><p>Font is missing the Indian Rupee Sign glyph. Please add a glyph for Indian Rupee Sign (₹) at codepoint U+20B9.</p>
+</p></div><!----></details></details><div class="clearfix"><!----></div></div></div></div><!----><!----></div></div>
+  
+
+<input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"><input type="file" multiple="multiple" class="dz-hidden-input" tabindex="-1" aria-label="hidden file upload" style="visibility: hidden; position: absolute; top: 0px; left: 0px; height: 0px; width: 0px;"></body></html>

@@ -1,0 +1,54 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{deVera1593}[2026/11/09 v1.1.0 Academic package for deVera1593-Woodcut font]
+
+\RequirePackage{iftex}
+
+\ifXeTeX
+  \RequirePackage{fontspec}
+\else\ifLuaTeX
+  \RequirePackage{fontspec}
+\else
+  \PackageError{deVera1593}{This package requires XeLaTeX or LuaLaTeX}{Please switch your LaTeX compiler engine to XeLaTeX or LuaLaTeX to use this historical font.}
+\fi\fi
+
+\newfontfamily\deVerafamily{deVera1593-Woodcut}[
+  Path = ./ ,
+  Extension = .otf ,
+  Ligatures = TeX ,
+  Scale = 2.0
+]
+
+% Note that LateX command names cannot contain numbers
+% Inline character macro (safe to use mid-sentence)
+\newcommand{\deVera}[1]{{%
+  \deVerafamily
+  #1%
+}}
+
+% Environment for mixed Latin/Baybayin lines with manual \\ breaks
+\newenvironment{deVeraparagraph}{%
+  \par
+  \begingroup
+  \fontsize{10pt}{24pt}\selectfont
+  \let\\\@normalcr
+  \noindent
+}{%
+  \par
+  \endgroup
+}
+
+
+% Environment for pure historical text blocks (respects literal code breaks)
+\newenvironment{deVerablock}{%
+  \par
+  \begingroup
+  \deVerafamily
+  \fontsize{10pt}{24pt}\selectfont
+  \raggedright % <-- Prevents LaTeX from stretching short lines
+  \obeycr
+}{%
+  \par
+  \endgroup
+}
+
+\endinput
