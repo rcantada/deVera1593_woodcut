@@ -1,6 +1,6 @@
 # deVera1593 Woodcut
 
-[![Latest Release](https://img.shields.io/github/v/release/rcantada/deVera1593_woodcut?label=Download%20Font&color=brightgreen)](https://github.com/rcantada/deVera1593_woodcut/latest)
+[![Latest Release](https://img.shields.io/github/v/release/rcantada/deVera1593_woodcut?label=Download%20Font&color=brightgreen)](https://github.com/rcantada/deVera1593_woodcut/releases/latest)
 [![License: OFL 1.1](https://img.shields.io/badge/License-OFL%201.1-blue.svg)](OFL.txt)
 
 **deVera1593 Woodcut** is an open-source, woodcut-style digital typeface based on the 1593 *Doctrina Christiana en lengua española y tagala*—the first book printed in the Philippines. It includes glyphs for both the **Latin Blackletter Rotunda** and **Baybayin** scripts, supporting traditional 16th-century orthography alongside a historically grounded modernized Baybayin extension (`B17+` / `B17atbp`).
