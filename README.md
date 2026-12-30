@@ -69,7 +69,9 @@ deVera1593-Woodcut/
 2. **`B17+` (`B17atbp` — Modernized Baybayin):** Implements a self-contained **100% Private Use Area (PUA) encoding** (`U+E000–U+E03E`) for both base characters and combining marks. See [`docs/PUA-mapping.md`](docs/PUA-mapping.md) for the complete codepoint specification.
 
 ### Specimens & LaTeX Package
-* **Diplomatic Editions:** Side-by-side HTML and PDF diplomatic editions of the 1593 *Doctrina Christiana* are available in `docs/specimens/html/` and `docs/specimens/pdf/` for both `B17` (`TGL_U1700`) and `B17atbp` (`PUA`).
+* **Diplomatic Editions:** Side-by-side HTML and PDF diplomatic editions of the 1593 *Doctrina Christiana* are available in `docs/specimens/html/` and `docs/specimens/pdf/`:
+  * **B17 (Standard Unicode Tagalog):** [Live HTML Preview](https://rcantada.github.io/deVera1593_woodcut/docs/specimens/html/doctrina_1593_diplomatic_edition_B17.html) | [PDF Edition](docs/specimens/pdf/doctrina_1593_diplomatic_edition_TGL_U1700_B17.pdf)
+  * **B17atbp (Modernized PUA):** [Live HTML Preview](https://rcantada.github.io/deVera1593_woodcut/docs/specimens/html/doctrina_1593_diplomatic_edition_PUA_B17atbp.html) | [PDF Edition](docs/specimens/pdf/doctrina_1593_diplomatic_edition_PUA_B17atbp.pdf)
 * **LaTeX Support:** A ready-to-use style file (`docs/specimens/latex/deVera1593.sty`) and compilable `.tex` examples are included for typesetting with XeLaTeX/LuaLaTeX (see [`docs/specimens/latex/README.md`](docs/specimens/latex/README.md)).
 
 ### Linux / Ubuntu Keyboard Pairing
