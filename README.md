@@ -73,7 +73,7 @@ deVera1593-Woodcut/
 * **LaTeX Support:** A ready-to-use style file (`docs/specimens/latex/deVera1593.sty`) and compilable `.tex` examples are included for typesetting with XeLaTeX/LuaLaTeX (see [`docs/specimens/latex/README.md`](docs/specimens/latex/README.md)).
 
 ### Linux / Ubuntu Keyboard Pairing
-On Ubuntu Linux, this font can be paired directly with the custom **`tgl-baybayin-xkb`** X Keyboard Extension (XKB) layout variants for seamless typing in both `B17` and `B17+`.
+On Ubuntu Linux, this font can be paired directly with the custom **[tgl-baybayin-xkb](https://github.com/rcantada/tgl-baybayin-xkb)** X Keyboard Extension (XKB) layout variants for seamless typing in both `B17` and `B17+`.
 
 ---
 
