@@ -173,7 +173,7 @@ This Font Software is licensed under the **SIL Open Font License, Version 1.1**.
 
 ## References
 
-* Balai Bahasa Provinsi Jawa Barat [West Java Provincial Language Center]. (2021). *Modul: Membaca dan menulis aksara Sunda* [Module: Reading and writing Sundanese script]. https://sirungbasa.kemendikdasmen.go.id/modul/BA_aksara.pdf ￼
+* Balai Bahasa Provinsi Jawa Barat [West Java Provincial Language Center]. (2021). *Modul: Membaca dan menulis aksara Sunda* [Module: Reading and writing Sundanese script]. https://sirungbasa.kemendikdasmen.go.id/modul/BA_aksara.pdf
 * Brennan, F. R. (2019, July 9). *The Baybayin "ra"—ᜍ: Its origins and a plea for its formal recognition* (Unicode Document L2/19-258R). https://www.unicode.org/L2/L2019/19258r-baybayin-ra.pdf
 * de Castro, P. A. (1930). *Ortografía y reglas de la lengua Tagalog acomodadas a sus propios caracteres*. Librería General de Victoriano Suárez.
 * de los Santos, N. (2014). *Saving endangered Philippine native scripts in a modern digital world through typography, technology, and standardization*.
